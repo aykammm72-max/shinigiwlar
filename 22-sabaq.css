@@ -1,0 +1,75 @@
+/*EXTERNAL*/
+/*.text{
+    color: blue;
+    font-size: 20px;
+}*/
+
+/*p{
+    color: black;
+}
+.text{
+    color: blue;
+}
+#info{
+    color: red;
+}*/
+
+/*ORDER*/
+/* p{
+    color: blue;
+}
+p{
+    color: green;
+} */
+
+/* p{
+    color: black;
+}
+
+.box{
+    color: green;
+}
+
+#text{
+    color:purple;
+} */
+
+/* p{color: black;}
+.b{color: blue;}
+#a{color: red;} */
+
+
+
+
+
+
+/* p {
+    color: red !important;
+}
+
+#text {
+    color: blue;
+} */
+/* 
+p{
+    color: black;
+}
+
+.a{color: blue;}
+.b{
+    color: green !important;
+}
+#text{
+    color: orange;
+} */
+ #special{
+    color: blue;
+ }
+
+ .box{
+    font-family: Arial, Helvetica, sans-serif;
+ }
+
+ .box{color: green !important;}
+
+ 

@@ -1,0 +1,33 @@
+/*CSS-Carting Style Sheets*/
+/*css heshqashan htmlsiz islenbeydi*/
+/*css htmlge xizmet qiladi*/
+/*inline css ol tek htmldin ishine jaziladi*/
+
+body{
+  background-color: rgba(224, 224, 147, 0.506);
+}
+h2 {
+    color: rgb(36, 93, 207);
+    text-align: center;
+}
+h1{
+  text-align: center;color: rgb(47, 47, 138);
+}
+p{
+  text-align: center;color: rgb(132, 177, 219);
+}
+a {
+  color: rgb(30, 208, 225);
+}
+figcaption {
+  color: rgb(16, 140, 33);
+}
+li{
+  text-align: left;color: rgb(171, 85, 85);
+}
+textarea{
+  color: rgb(216, 156, 77);
+}
+img{
+  font-variation-settings: initial;
+}

@@ -1,0 +1,40 @@
+*{
+    background-color: rgb(151, 123, 123);
+}
+h1{
+    color: aliceblue;
+    border: 2px  solid rgb(216, 82, 82);
+    border-width: 5px;
+    border-style:groove;
+    border-image: 11px;
+    padding: 20px;
+    margin: 15px;
+    margin-top: 50px;
+    margin-left: 100px;
+    margin-right: 100px;
+    
+}
+img{
+    border-radius: 100px;
+}
+p{
+    color: blue;
+    background-color: brown;
+}
+.text{
+   border-style: dashed;
+   border-radius: 11px;
+}
+.abc{
+    border-style: dotted;
+    border-radius: 10px;
+}
+.style{
+    border-style: double;
+    border-radius: 15px;
+}
+.b{
+    border-radius: 10px;
+   border-style: solid;
+   box-sizing: content-box;
+}

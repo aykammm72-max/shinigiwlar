@@ -1,0 +1,89 @@
+ .misal1{
+    text-shadow:2px 2px rgb(161, 196, 161);
+    font-size: 30px;
+ } 
+ .misal2{
+    text-shadow:3px 3px black,6px 6px 3px rgb(170, 105, 105),2px 2px yellow;
+     font-size: 30px;
+ } 
+ .misal3{
+    text-shadow:2px 2px 4px red;
+     font-size: 30px;
+ }
+ .misal4{
+   text-shadow: 0 0 3px #ff0000, 0 0 5px #0000ff;
+    font-size: 30px;
+   
+ }
+ .container{
+    display: flex;
+    flex-wrap: wrap;
+     gap: 30px;
+     margin:50px;
+      
+ }
+ .box{
+    width: 200px;
+    height: 200px;
+    border: 2px solid #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:#f0f0f0;
+
+ }
+ .txt1{
+    transform: rotate(10deg);
+  
+ }
+ .txt2{
+    transform: rotate(-10deg);
+ }
+ .txt3{
+    transform: rotate(45deg);
+ }
+ .txt4{
+    transform: rotate(90deg);
+ }
+ .txt5{
+    transform: rotate(180deg);
+ }
+ .txt6{
+    transform: rotate(270deg);
+ }
+ .cursor-box{
+   border: 1px solid #ccc;
+   padding: 10px;
+   margin: 5px;
+ }
+
+ .ms1{
+   cursor: default;
+ }
+ .ms2{
+   cursor: pointer;
+ }
+ .ms3{
+   cursor: help;
+ }
+ .ms4{
+   cursor: wait;
+ }
+ .ms5{
+   cursor: crosshair;
+ }
+ .ms6{
+   cursor:text ;
+ }
+ .ms7{
+   cursor: move;
+ }
+ .ms8{
+   cursor: not-allowed;
+ }
+
+
+ 
+ 
+
+       
